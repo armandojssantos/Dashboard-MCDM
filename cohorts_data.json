@@ -1,0 +1,62 @@
+[
+  {
+    "year": 2020,
+    "name": "Turma 2020",
+    "turno": "TARDE",
+    "total_students": 44,
+    "dropout_rate": 3.93,
+    "failure_rate": 6.55,
+    "average_grade": 8.69,
+    "total_records": 702
+  },
+  {
+    "year": 2021,
+    "name": "Turma 2021",
+    "turno": "MANHA",
+    "total_students": 22,
+    "dropout_rate": 6.42,
+    "failure_rate": 10.69,
+    "average_grade": 7.94,
+    "total_records": 505
+  },
+  {
+    "year": 2022,
+    "name": "Turma 2022",
+    "turno": "TARDE",
+    "total_students": 29,
+    "dropout_rate": 9.46,
+    "failure_rate": 15.76,
+    "average_grade": 7.85,
+    "total_records": 425
+  },
+  {
+    "year": 2023,
+    "name": "Turma 2023",
+    "turno": "NOITE",
+    "total_students": 41,
+    "dropout_rate": 6.19,
+    "failure_rate": 10.32,
+    "average_grade": 7.86,
+    "total_records": 630
+  },
+  {
+    "year": 2024,
+    "name": "Turma 2024",
+    "turno": "NOITE",
+    "total_students": 34,
+    "dropout_rate": 3.84,
+    "failure_rate": 6.4,
+    "average_grade": 8.26,
+    "total_records": 328
+  },
+  {
+    "year": 2025,
+    "name": "Turma 2025",
+    "turno": "TARDE",
+    "total_students": 28,
+    "dropout_rate": 8.78,
+    "failure_rate": 14.63,
+    "average_grade": 8.09,
+    "total_records": 82
+  }
+]
